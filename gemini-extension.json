@@ -1,0 +1,11 @@
+{
+  "name": "mailmanapi",
+  "version": "1.0.0",
+  "description": "Send postal mail: USPS letters, Certified Mail with e-Return Receipt, postcards. You approve each.",
+  "mcpServers": {
+    "mailmanapi": {
+      "httpUrl": "https://mailmanapi.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
