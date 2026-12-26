@@ -1,7 +1,7 @@
 {
   "name": "mailmanapi",
-  "version": "1.0.0",
-  "description": "Send postal mail: USPS letters, Certified Mail with e-Return Receipt, postcards. You approve each.",
+  "version": "1.0.1",
+  "description": "Send postal mail from Gemini CLI: letters, USPS Certified Mail and postcards. You check every page and pay by card. No account.",
   "mcpServers": {
     "mailmanapi": {
       "httpUrl": "https://mailmanapi.com/mcp"

@@ -1,6 +1,6 @@
 # MailmanAPI for Gemini CLI
 
-Send postal mail: USPS letters, Certified Mail with e-Return Receipt, postcards. You approve each.
+Send postal mail from Gemini CLI: letters, USPS Certified Mail and postcards. You check every page and pay by card. No account.
 
 ## Install
 
@@ -14,7 +14,7 @@ No key is required for quotes or drafts.
 
 ## Optional API key
 
-Set `MAILMAN_API_KEY` in your environment before starting Gemini CLI.
+Set `MAILMANAPI_KEY` in your environment before starting Gemini CLI.
 Merge this entry into `~/.gemini/settings.json` to override the extension's connection.
 Keep the placeholder as written.
 
@@ -24,7 +24,7 @@ Keep the placeholder as written.
     "mailmanapi": {
       "httpUrl": "https://mailmanapi.com/mcp",
       "headers": {
-        "Authorization": "Bearer ${MAILMAN_API_KEY}"
+        "Authorization": "Bearer ${MAILMANAPI_KEY}"
       }
     }
   }
